@@ -12,9 +12,6 @@ Irlang is centralised by a gigantic metal structure whose shape is a combination
   
 While most of the townsfolk are living in the central section, the adventurous ones choose to live on the smaller living spheres. Each sphere are actually detachable and is able to also function as a boat, and the bigger one as a ship.  
   
-##The Islands  
-
-  
 #The Characters  
 The Irlangese had been living on the sea for generations. They develop stronger bodies and muscles mainly due to the high protein food and daily activities on the sea. They are also not all brawn. Around half of them enjoy reading, researching and innovating not only to survive, but to grow and and venture.
 
