@@ -13,6 +13,9 @@ Irlang is centralised by a gigantic metal structure whose shape is a combination
 While most of the townsfolk are living in the central section, the adventurous ones choose to live on the smaller living spheres. Each sphere are actually detachable and is able to also function as a boat, and the bigger one as a ship.  
   
 #The Characters  
-The Irlangese had been living on the sea for generations. They develop stronger bodies and muscles mainly due to the high protein food and daily activities on the sea. They are not all brawn. Around half of them enjoy reading, researching and innovating not only to survive, but to grow and venture.
+The Irlangese had been living on the sea for generations. They develop stronger bodies and muscles mainly due to the high protein food and daily activities on the sea. They are not all brawn. Around half of them enjoy reading, researching and innovating not only to survive, but to grow and venture. These are the ones who aim to be cartographers.  
+  
+##Cartographers  
+At a glance, it is curious as what would the cartographers should chart other than their largest town's section. But the sky and the sea do need to be charted and mapped. The position of the stars, for example, would be a guidance for the sailors to venture around the ocean. The sea currents are also very predictable when meticulously charted, enabling fishermen to predict what type of fish or weeds that the sea will provide for the town. The cartographers utilises many types of tools and equipment to do their tasks starting from the larger ones such as floating devices, ships, sea anchor; up to smaller handheld, or often, wearable ones such as sextants, binoculars, scaling apparatus, and last but not least, pencil and paper.
 
 
