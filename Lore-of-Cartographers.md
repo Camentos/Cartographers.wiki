@@ -18,6 +18,6 @@ The Irlangese had been living on the sea for generations. They develop stronger 
 ##Cartographers  
 At a glance, it is curious as what would the cartographers should chart other than their largest town's section. But the sky and the sea do need to be charted and mapped. The position of the stars, for example, would be a guidance for the sailors to venture around the ocean. The sea currents are also very predictable when meticulously charted, enabling fishermen to predict what type of fish or weeds that the sea will provide for the town. The cartographers utilises many types of tools and equipment to do their tasks starting from the larger ones such as floating devices, ships, sea anchor; up to smaller handheld, or often, wearable ones such as sextants, binoculars, scaling apparatus, and last but not least, pencil and paper.  
   
-![Initial Rendition of Irlangese Cartographers and Their Costumes](https://madewith.unity.com/sites/default/files/styles/gallery_thumbnail/public/mwu_screenshot_characters1.jpg?itok=pQjA235W)
+![Initial Rendition of Irlangese Cartographers and Their Costumes](https://madewith.unity.com/sites/default/files/styles/gallery_large/public/mwu_screenshot_characters1.jpg?itok=s09EowAa)
 
 
