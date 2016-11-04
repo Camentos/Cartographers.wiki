@@ -1,7 +1,7 @@
 This particular wiki contains the dramatic elements of the game. This will function as the designers' playing ground and references.
 
 #The Beginning  
-The story begins when a man, Argu, found an island on the horizon. He and his people had been living in Irlang, a floating town on the surface of the ocean whose people had never seen land for generations. No one has any memory or records of how they were reached there. But each generation of this town had been passing down a saying, "Someday, we will see the end to the sea."  
+The story begins when a man, Argu, found an island on the horizon. He and his people had been living in Irlang, a floating town on the surface of the ocean whose people had never seen land for generations. No one has any memory or records of how they reached there. But each generation of this town had been passing down a saying, "Someday, we will see the end to the sea."  
   
 That is the very saying that made Argu and his group of cartographers embark on an adventure. An adventure to map the so-called end of his world, the Land.  
   
